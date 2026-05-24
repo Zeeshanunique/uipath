@@ -1,2 +1,4 @@
 .env
 .uipath
+.playwright-mcp
+__pycache__

@@ -57622,3 +57622,6 @@ You can disable this directive using the boolean disable-auto-accessible-label a
 [14161742ms] [LOG] [SW:Diagnostics] [Debug] DebugHubConnectionService.getActiveConnection$: no active sessionId — throwing ConnectionNotFound @ https://cloud.uipath.com/static_/quantvjghdyk/studio_/3280.eb2a5a40.js:12
 [14161756ms] [ERROR] Failed to load resource: net::ERR_INVALID_HANDLE @ https://cloud.uipath.com/studio_/MicrosoftApplicationInsights:0
 [14161756ms] [ERROR] Failed to load resource: net::ERR_INVALID_HANDLE @ https://dc.services.visualstudio.com/v2/track:0
+[53371801ms] [WARNING] Manifest: property 'start_url' ignored, should be same origin as document. @ https://platform-cdn.uipath.com/portal/portal/manifest.json:0
+[53372162ms] [INFO] [2026-05-24T05:57:58.181Z] Information: Normalizing '/notificationservice_/notificationdispatcherinappworker/hub/notification' to 'https://cloud.uipath.com/notificationservice_/notificationdispatcherinappworker/hub/notification'. @ https://platform-cdn.uipath.com/apollo-packages/portal-shell/3.351.7/p-1ef1c99f.js:0
+[53372317ms] [LOG] CLOUDRPA_VERSION 26.5.20-release.36 @ https://platform-cdn.uipath.com/portal/portal/static/js/index.ec9de51f.js:1
